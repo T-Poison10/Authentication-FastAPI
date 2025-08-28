@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailAuth - Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="navbar">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+    
+    <div class="card">
+      <div class="logo">
+        <h1>🎉 Welcome!</h1>
+        <p>You're successfully logged in</p>
+      </div>
+      
+      <div id="profile-info" class="profile-info">
+        <h3>Your Profile</h3>
+        <p><strong>Email:</strong> <span id="user-email">Loading...</span></p>
+        <p><strong>Status:</strong> <span id="user-status">Verified</span></p>
+        <p><strong>Login Method:</strong> <span id="login-method">-</span></p>
+      </div>
+      
+      <button class="btn btn-secondary" onclick="logout()">Sign Out</button>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script>
+    if (!loadUser()) {
+      window.location.href = 'login.html';
+    }
+    
+    async function loadUserProfile() {
+      try {
+        const profile = await apiCall('/me');
+        document.getElementById('user-email').textContent = profile.email;
+        document.getElementById('login-method').textContent = getCurrentUser().loginMethod;
+      } catch (error) {
+        console.error('Failed to load profile:', error);
+        document.getElementById('user-email').textContent = getCurrentUser().email;
+        document.getElementById('login-method').textContent = getCurrentUser().loginMethod;
+      }
+    }
+    
+    function logout() {
+      localStorage.removeItem('user');
+      window.location.href = 'index.html';
+    }
+    
+    loadUserProfile();
+  </script>
+</body>
+</html>

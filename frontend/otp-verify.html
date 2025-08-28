@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailAuth - Verify OTP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="logo">
+        <h1>🔐 Verify OTP</h1>
+        <p>Enter the code we sent to your email</p>
+      </div>
+      
+      <div id="alert"></div>
+      
+      <div class="otp-email-display">
+        Code sent to: <strong id="email-display">...</strong>
+      </div>
+      
+      <form id="otp-verify-form">
+        <div class="form-group">
+          <label>Enter 6-digit code</label>
+          <div class="otp-input-container">
+            <input type="text" id="otp-code" required maxlength="6" pattern="[0-9]{6}" 
+                  placeholder="123456" autocomplete="one-time-code"
+                  inputmode="numeric" style="letter-spacing: 4px; font-size: 20px; text-align: center;">
+          </div>
+          <div class="otp-timer" id="timer">Code expires in: 5:00</div>
+        </div>
+        
+        <button type="submit" class="btn">
+          <span id="btn-text">Verify Code</span>
+          <div id="loading" class="loading" style="display: none;"></div>
+        </button>
+        
+        <button type="button" class="btn btn-secondary" id="resend-btn">
+          Request New Code
+        </button>
+      </form>
+      
+      <div class="text-center mt-1">
+        <a href="login.html" class="link">← Back to Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script>
+    let timerInterval;
+    let email = '';
+    
+    function getEmail() {
+      const params = new URLSearchParams(window.location.search);
+      const urlEmail = params.get('email');
+      
+      if (urlEmail) {
+        return decodeURIComponent(urlEmail);
+      }
+      
+      return sessionStorage.getItem('otpEmail') || '';
+    }
+    
+    function startTimer(minutes = 5) {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+      }
+      
+      const timerElement = document.getElementById('timer');
+      let totalSeconds = minutes * 60;
+      
+      function updateTimer() {
+        const mins = Math.floor(totalSeconds / 60);
+        const secs = totalSeconds % 60;
+        timerElement.textContent = `Code expires in: ${mins}:${secs < 10 ? '0' : ''}${secs}`;
+        
+        if (totalSeconds <= 0) {
+          clearInterval(timerInterval);
+          timerElement.textContent = 'Code expired. Please request a new one.';
+          timerElement.style.color = '#dc3545';
+        }
+        
+        totalSeconds--;
+      }
+      
+      updateTimer();
+      timerInterval = setInterval(updateTimer, 1000);
+    }
+    
+    async function requestOTP(email) {
+      try {
+        showAlert('Requesting new OTP code...', 'info');
+        
+        await apiCall('/login/otp/request', { email }, 'POST');
+        
+        showAlert('OTP code sent! Check your email for the 6-digit code.', 'success');
+        startTimer(5);
+      } catch (error) {
+        showAlert(`Failed to send OTP: ${error.message}`, 'error');
+      }
+    }
+    
+    function init() {
+      email = getEmail();
+      
+      if (!email) {
+        showAlert('Email not provided. Please return to login page.', 'error');
+        document.getElementById('email-display').textContent = 'Not available';
+        document.getElementById('otp-verify-form').style.display = 'none';
+        return;
+      }
+      
+      document.getElementById('email-display').textContent = email;
+      startTimer(5);
+      
+      document.getElementById('otp-code').focus();
+    }
+    
+    document.getElementById('otp-verify-form').onsubmit = async (e) => {
+      e.preventDefault();
+      clearAlert();
+      setLoading(true);
+      
+      try {
+        const otp = document.getElementById('otp-code').value;
+        
+        if (otp.length !== 6 || !/^\d+$/.test(otp)) {
+          throw new Error('Please enter a valid 6-digit code');
+        }
+        
+        const result = await apiCall('/login/otp/verify', {
+          email: email,
+          otp: otp
+        }, 'POST');
+        
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+        
+        sessionStorage.removeItem('otpEmail');
+        
+        saveUser(result, 'otp');
+        window.location.href = 'dashboard.html';
+        
+      } catch (error) {
+        showAlert(error.message, 'error');
+      } finally {
+        setLoading(false);
+      }
+    };
+    
+    document.getElementById('resend-btn').onclick = function() {
+      if (email) {
+        requestOTP(email);
+      } else {
+        showAlert('Email not available. Please return to login page.', 'error');
+      }
+    };
+    
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

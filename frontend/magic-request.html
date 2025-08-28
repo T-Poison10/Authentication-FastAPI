@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Request Magic Link</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="logo">
+        <h1>📧 Magic Link Login</h1>
+        <p>Enter your email to receive a magic login link</p>
+      </div>
+      <div id="alert"></div>
+      <form id="magic-request-form">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+        <button type="submit" class="btn">
+          <span id="btn-text">Send Magic Link</span>
+          <div id="loading" class="loading" style="display: none;"></div>
+        </button>
+      </form>
+      <div class="text-center mt-1">
+        <a href="login.html" class="link">← Back to Sign In</a>
+      </div>
+    </div>
+  </div>
+  <script src="utils.js"></script>
+  <script>
+    document.getElementById('magic-request-form').onsubmit = async (e) => {
+      e.preventDefault();
+      clearAlert();
+      setLoading(true);
+      try {
+        const email = document.getElementById('email').value;
+        await apiCall('/login/magic/request', { email }, 'POST');
+        showAlert('Magic link sent! Check your email.', 'success');
+      } catch (error) {
+        showAlert(error.message, 'error');
+      } finally {
+        setLoading(false);
+      }
+    };
+  </script>
+</body>
+</html>

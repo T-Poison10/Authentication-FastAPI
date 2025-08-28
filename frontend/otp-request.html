@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailAuth - Request OTP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="logo">
+        <h1>🔢 OTP Login</h1>
+        <p>Enter your email to receive a 6-digit code</p>
+      </div>
+      
+      <div id="alert"></div>
+      
+      <form id="otp-request-form">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+        
+        <button type="submit" class="btn">
+          <span id="btn-text">Send OTP Code</span>
+          <div id="loading" class="loading" style="display: none;"></div>
+        </button>
+      </form>
+      
+      <div class="text-center mt-1">
+        <a href="login.html" class="link">← Back to Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script>
+    document.getElementById('otp-request-form').onsubmit = async (e) => {
+      e.preventDefault();
+      clearAlert();
+      setLoading(true);
+      
+      try {
+        const email = document.getElementById('email').value;
+        
+await apiCall('/login/otp/request', { email }, 'POST');        
+        // Save email for verification page
+        sessionStorage.setItem('otpEmail', email);
+        
+        // Redirect to verification page
+        window.location.href = `otp-verify.html?email=${encodeURIComponent(email)}`;
+        
+      } catch (error) {
+        showAlert(error.message, 'error');
+      } finally {
+        setLoading(false);
+      }
+    };
+  </script>
+</body>
+</html>

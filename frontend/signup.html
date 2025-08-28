@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailAuth - Sign Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="logo">
+        <h1>Create Account</h1>
+      </div>
+      
+      <div id="alert"></div>
+      
+      <form id="signup-form">
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="email" required>
+        </div>
+        
+        <div class="form-group">
+          <label>Password (min 8 characters)</label>
+          <input type="password" id="password" required minlength="8">
+        </div>
+        
+        <button type="submit" class="btn">
+          <span id="btn-text">Create Account</span>
+          <div id="loading" class="loading" style="display: none;"></div>
+        </button>
+      </form>
+      
+      <div class="text-center mt-1">
+        <a href="login.html" class="link">Already have an account? Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script>
+    document.getElementById('signup-form').onsubmit = async (e) => {
+      e.preventDefault();
+      clearAlert();
+      setLoading(true);
+      
+      try {
+        await apiCall('/signup', {
+          email: document.getElementById('email').value,
+          password: document.getElementById('password').value
+        }, 'POST');
+        
+        window.location.href = 'verify-email.html';
+      } catch (error) {
+        showAlert(error.message, 'error');
+      } finally {
+        setLoading(false);
+      }
+    };
+  </script>
+</body>
+</html>

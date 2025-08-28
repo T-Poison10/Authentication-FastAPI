@@ -1,0 +1,272 @@
+
+================ EMAIL (demo) ================
+To: dipansilwal10@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:15:53.367189Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=9C5JReZEBXcZUiZcODSJV-ZdCXCPkym_o3AJHGLzAMo
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:18:01.427317Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=QWO6vU7obv2jTOlvZGFQPnkKMOgRT-oCIW3Welp-Ykw
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: hello@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:21:41.634046Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=GfaThjpKmhS3k9axB3fydNdw7vrMnC5M1rLw0kyO0kY
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal10@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:34:35.122993Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=Q3O7qA2KBRYTfys1I6V87OpmyHbuvz90swRPJCj1wyk
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:35:53.560990Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=Dz7qU0QrNFW0Rw7ENn1Qrswzaht3uGXoVV6QRIR46KI
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:37:59.400463Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=x3R3BvTe-K098DvgTTsYrRd1tIYhqho9YnKG8oF03Zk
+This link expires in 30 minutes.
+=============================================
+
+[2025-08-28T04:39:47.047594Z] Email sent to dipansilwal11@gmail.com: Verify your email
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T04:39:59.565041Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=IQwJa9xrgP3GQPVUrNF3y4Qs9vC2dY8H0yOLJijqMPE
+This link expires in 30 minutes.
+=============================================
+
+[2025-08-28T04:41:06.926514Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T04:45:48.234922Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T04:52:47.660780Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T04:53:27.156652Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T04:57:28.910563Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T04:58:26.738155Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:01:27.566373Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:04:45.139312Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:06:51.661095Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T05:08:37.865042Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:10:38.472427Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=8jailbUx4rZ9WOCUvXtPiD69guB-_YYz3I2KjnwQzrg
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:10:45.760262Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=-EXOx7Wt7ENLRzkcgMW1PTUkWvduz-0eC9bPy22B9bM
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:11:15.049252Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=niuBWPUOLrHh5U-vwMfudtYXl6l9ZzYaC-rjD2Qj8QE
+This link expires in 15 minutes and is single-use.
+=============================================
+
+[2025-08-28T05:11:45.021371Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:12:30.936086Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:17:26.002898Z
+
+Click to sign in: http://127.0.0.1:8000/frontend/magic.html?token=1Lly00NTeEcJOIGbkl3wNk2hBE3Er2O7xtP4WZJ5VKg
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:17:52.683387Z
+
+Click to sign in: http://127.0.0.1:8000/frontend/magic.html?token=Mp_YFTaJBUC6B5DxiN-Y9Y6GkleARFsn-NyrP8PHZCk
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:18:21.575666Z
+
+Click to sign in: http://127.0.0.1:8000/frontend/magic.html?token=swIeZ3hHA7GnUluU8prVzWfjgyA2S3CF4E1yRx-rqo0
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:20:11.622682Z
+
+Click to sign in: http://127.0.0.1:8000/frontend/magic.html?token=meWAVkeTvtCsgFlgq-NNThN9_JvOrBMTbQC1pkNQS84
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T05:22:14.394648Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=jzabeYZTGAGmMKHxZrQjUosaGMtqSafAdbfqtaXDB2o
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:22:59.308027Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=HRB0jvfh5IRcsoqjAPW1G09hHYesDKstQVZfy9KstU0
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:24:56.370945Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=rpTOE-7P9H7n3PrS7ZJQVUC3z4QZhIjc2jn-R8B2vzU
+This link expires in 15 minutes and is single-use.
+=============================================
+
+[2025-08-28T05:26:11.729478Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:28:15.175535Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:30:12.363177Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:31:15.709625Z] Email sent to dipansilwal10@gmail.com: Your OTP code
+[2025-08-28T05:33:18.816738Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T05:34:07.953459Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T05:37:17.734648Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T05:38:10.090045Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:41:00.855579Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+[2025-08-28T05:41:09.963026Z] Email sent to dipansilwal11@gmail.com: Your OTP code
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Verify your email
+Time: 2025-08-28T05:50:31.723523Z
+
+Click to verify: http://127.0.0.1:8000/verify?token=yLoq7iY_LFZ3HO0-6rBW-HR-5lSse1gMz4I2nWrCAfM
+This link expires in 30 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your OTP verification code
+Time: 2025-08-28T05:51:33.762274Z
+
+Your verification code is: 861208
+This code expires in 5 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T05:51:49.796366Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=0gdAK7kmUoGBg6KXz7pGm107rHxNh7dAodyJEW38LJU
+This link expires in 15 minutes and is single-use.
+=============================================
+
+[2025-08-28T05:52:42.451779Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T05:52:58.449923Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T05:53:26.971137Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T05:54:31.643867Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T05:55:34.248304Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T06:02:25.282154Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T06:03:10.361427Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T06:06:38.973120Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T06:18:46.077466Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T06:19:22.208052Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your OTP verification code
+Time: 2025-08-28T07:06:58.913643Z
+
+Your verification code is: 000258
+This code expires in 5 minutes.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T07:11:05.419474Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=4E-8HdUJWc2fpMOMcdwWYkGQvGRtvxcyckn5ku52TRE
+This link expires in 15 minutes and is single-use.
+=============================================
+
+
+================ EMAIL (demo) ================
+To: dipansilwal11@gmail.com
+Subject: Your magic sign-in link
+Time: 2025-08-28T07:11:46.240532Z
+
+Click to sign in: http://127.0.0.1:5500/frontend/magic.html?token=33OoARTK0W0nmKNXGX2YPhsilKvguy1VYsesRqVwYUQ
+This link expires in 15 minutes and is single-use.
+=============================================
+
+[2025-08-28T07:11:56.971606Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T07:14:28.211864Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T07:16:40.730739Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T07:17:39.049122Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T07:20:14.609425Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
+[2025-08-28T10:06:47.574241Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T10:07:42.914944Z] Email sent to dipansilwal11@gmail.com: Verify your email
+[2025-08-28T10:11:35.209355Z] Email sent to dipansilwal11@gmail.com: Your magic sign-in link
+[2025-08-28T10:12:08.776526Z] Email sent to dipansilwal11@gmail.com: Your OTP verification code
